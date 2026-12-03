@@ -69,7 +69,12 @@ const MOTOS_DEMO = [
   { id:"mt125-2024", nom:"Yamaha MT-125 2024", cat:"Roadster · Hors taxe",
     desc:"Année 2024, 10 300 km, Akrapovic. Hors taxe, documents disponibles.",
     prix:1850000, badge:"10 300 km",
-    imgs:["assets/img/p-mt125-2024.webp","assets/img/p-mt125-2024-2.webp","assets/img/p-mt125-2024-3.webp","assets/img/p-mt125-2024-4.webp"] }
+    imgs:["assets/img/p-mt125-2024.webp","assets/img/p-mt125-2024-2.webp","assets/img/p-mt125-2024-3.webp","assets/img/p-mt125-2024-4.webp"] },
+
+  { id:"mt07-2024", nom:"Yamaha MT-07 2024", cat:"Roadster · SC Project",
+    desc:"Moteur CP2, 6 vitesses, 32 000 km. CIL, assurance et vignette disponibles.",
+    prix:3300000, badge:"32 000 km",
+    imgs:["assets/img/p-mt07-2024.webp","assets/img/p-mt07-2024-2.webp","assets/img/p-mt07-2024-3.webp","assets/img/p-mt07-2024-4.webp"] }
 
   /* Vendues, retirées du catalogue :
      - BMW S1000R 2023 (id "bmw-s1000r") — retirée le 2026-12-03
