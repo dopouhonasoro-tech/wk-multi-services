@@ -56,16 +56,6 @@ function pixel(evt, params) {
      badge  : étiquette orange facultative
    ═══════════════════════════════════════════════════════════════ */
 const MOTOS_DEMO = [
-  { id:"mt07-2022-import", nom:"Yamaha MT-07 2022", cat:"Roadster · importée",
-    desc:"Moteur CP2, 6 vitesses, réservoir 11 L. Importée, cédée hors taxe.",
-    prix:2900000, badge:"Hors taxe",
-    imgs:["assets/img/p-mt07-2022-import.webp","assets/img/p-mt07-2022-import-2.webp"] },
-
-  { id:"mt07-2020", nom:"Yamaha MT-07 2020", cat:"Roadster · 2020",
-    desc:"Moteur CP2, 6 vitesses, ligne d'échappement Akrapovic. Documents disponibles.",
-    prix:2900000, badge:"Akrapovic",
-    imgs:["assets/img/p-mt07-2020.webp","assets/img/p-mt07-2020-2.webp","assets/img/p-mt07-2020-3.webp","assets/img/p-mt07-2020-4.webp"] },
-
   { id:"bmw-s1000r", nom:"BMW S1000R 2023", cat:"Roadster · 4 cylindres",
     desc:"4 cylindres, écran TFT, shifter up, 28 000 km. Ligne d'échappement Black Windows, 2 clés, documents disponibles.",
     prix:5000000, badge:"4 cylindres",
@@ -74,12 +64,18 @@ const MOTOS_DEMO = [
   { id:"tenere-2024", nom:"Yamaha Ténéré 2024", cat:"Trail · 2024",
     desc:"Moteur CP2, 6 vitesses, 10 500 km. Assurance, vignette et Côte d'Ivoire Logistique à jour.",
     prix:4850000, badge:"10 500 km",
-    imgs:["assets/img/p-tenere-2024.webp","assets/img/p-tenere-2024-2.webp","assets/img/p-tenere-2024-3.webp"] }
+    imgs:["assets/img/p-tenere-2024.webp","assets/img/p-tenere-2024-2.webp","assets/img/p-tenere-2024-3.webp"] },
+
+  { id:"mt07-2023", nom:"Yamaha MT-07 2023", cat:"Roadster · Hors taxe",
+    desc:"Année 2023, 16 000 km, 6 vitesses. Hors taxe, documents disponibles.",
+    prix:3600000, badge:"16 000 km",
+    imgs:["assets/img/p-mt07-2023.webp","assets/img/p-mt07-2023-2.webp","assets/img/p-mt07-2023-3.webp","assets/img/p-mt07-2023-4.webp"] }
 
   /* Vendues, retirées du catalogue le 2026-09-08 :
      - Yamaha Ténéré 700 (id "tenere-700")
      - Yamaha MT-07 2022 à 2 800 000 F (id "mt07-2022")
      - Yamaha Cygnus 125 (id "cygnus-125")
+     - Yamaha MT-07 2022 importée et MT-07 2020 (ids "mt07-2022-import", "mt07-2020")
      Les photos restent dans assets/img/ (inoffensif, juste inutilisé) ;
      remettre un bloc ici pour les republier si une même moto revient en stock. */
 ];
@@ -95,7 +91,7 @@ const ACCESSOIRES_DEMO = [];
 const CATEGORIES = [
   { nom:"Motos",             sous:`${MOTOS_DEMO.length} motos disponibles`, img:"assets/img/c-motos.webp", lien:"#motos" },
   { nom:"Accessoires",       sous:"Sur demande",          img:"assets/img/c-accessoires.webp",lien:"#accessoires" },
-  { nom:"Location moto",     sous:"Dès 15 000 F/jour",    img:"assets/img/loc-moto.webp",     lien:"#location" },
+  { nom:"Location moto",     sous:"Dès 30 000 F/heure",    img:"assets/img/loc-moto.webp",     lien:"#location" },
   { nom:"Location voiture",  sous:"Dès 35 000 F/jour",    img:"assets/img/loc-voiture.webp",  lien:"#location" },
   { nom:"Entretien",         sous:"Atelier Marcory",      img:"assets/img/c-entretien.webp",  lien:"#entretien" }
 ];
