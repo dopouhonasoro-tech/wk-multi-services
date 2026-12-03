@@ -56,11 +56,6 @@ function pixel(evt, params) {
      badge  : étiquette orange facultative
    ═══════════════════════════════════════════════════════════════ */
 const MOTOS_DEMO = [
-  { id:"bmw-s1000r", nom:"BMW S1000R 2023", cat:"Roadster · 4 cylindres",
-    desc:"4 cylindres, écran TFT, shifter up, 28 000 km. Ligne d'échappement Black Windows, 2 clés, documents disponibles.",
-    prix:5000000, badge:"4 cylindres",
-    imgs:["assets/img/p-bmw-s1000r.webp","assets/img/p-bmw-s1000r-2.webp","assets/img/p-bmw-s1000r-3.webp","assets/img/p-bmw-s1000r-4.webp"] },
-
   { id:"tenere-2024", nom:"Yamaha Ténéré 2024", cat:"Trail · 2024",
     desc:"Moteur CP2, 6 vitesses, 10 500 km. Assurance, vignette et Côte d'Ivoire Logistique à jour.",
     prix:4850000, badge:"10 500 km",
@@ -76,7 +71,8 @@ const MOTOS_DEMO = [
     prix:1850000, badge:"10 300 km",
     imgs:["assets/img/p-mt125-2024.webp","assets/img/p-mt125-2024-2.webp","assets/img/p-mt125-2024-3.webp","assets/img/p-mt125-2024-4.webp"] }
 
-  /* Vendues, retirées du catalogue le 2026-09-08 :
+  /* Vendues, retirées du catalogue :
+     - BMW S1000R 2023 (id "bmw-s1000r") — retirée le 2026-12-03
      - Yamaha Ténéré 700 (id "tenere-700")
      - Yamaha MT-07 2022 à 2 800 000 F (id "mt07-2022")
      - Yamaha Cygnus 125 (id "cygnus-125")
