@@ -69,7 +69,12 @@ const MOTOS_DEMO = [
   { id:"mt07-2023", nom:"Yamaha MT-07 2023", cat:"Roadster · Hors taxe",
     desc:"Année 2023, 16 000 km, 6 vitesses. Hors taxe, documents disponibles.",
     prix:3600000, badge:"16 000 km",
-    imgs:["assets/img/p-mt07-2023.webp","assets/img/p-mt07-2023-2.webp","assets/img/p-mt07-2023-3.webp","assets/img/p-mt07-2023-4.webp"] }
+    imgs:["assets/img/p-mt07-2023.webp","assets/img/p-mt07-2023-2.webp","assets/img/p-mt07-2023-3.webp","assets/img/p-mt07-2023-4.webp"] },
+
+  { id:"mt125-2024", nom:"Yamaha MT-125 2024", cat:"Roadster · Hors taxe",
+    desc:"Année 2024, 10 300 km, Akrapovic. Hors taxe, documents disponibles.",
+    prix:1850000, badge:"10 300 km",
+    imgs:["assets/img/p-mt125-2024.webp","assets/img/p-mt125-2024-2.webp","assets/img/p-mt125-2024-3.webp","assets/img/p-mt125-2024-4.webp"] }
 
   /* Vendues, retirées du catalogue le 2026-09-08 :
      - Yamaha Ténéré 700 (id "tenere-700")
